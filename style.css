@@ -1,0 +1,66 @@
+/* -------------------- Body -------------------- */
+body {
+    margin: 0; /* Saxitaan: margin:1 → margin:0 */
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #eae4e4; /* Saxitaan: color code sax ah */
+    font-style: italic;
+}
+
+/* -------------------- Header -------------------- */
+header {
+    background-color: #566a7e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* -------------------- Navigation -------------------- */
+nav {
+    background-color: #bac4ce;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e74c3c;
+}
+
+/* -------------------- Main Content -------------------- */
+main {
+    padding: 50px;
+}
+
+h2 {
+    color: #2e6ead;
+    text-align: center;
+}
+
+p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+h3 {
+    color: #e74c3c;
+}
+
+/* -------------------- Lists -------------------- */
+ol, ul {
+    font-size: 20px; /* Saxitaan: PX → px */
+    margin-left: 20px;
+}
+
+/* -------------------- Footer -------------------- */
+footer {
+    background-color: #2C3E50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
